@@ -713,6 +713,8 @@ class Model(nn.Module):
                         speaker=speaker, text=generation_text, audio=context[0].audio
                     )
                 ]
+            else:
+                current_context = context
 
             start_time = time.perf_counter()
 
